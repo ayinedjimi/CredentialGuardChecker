@@ -1,126 +1,102 @@
 # 🚀 Credential Guard Checker
 
+<div align="center">
 
-**Ayi NEDJIMI Consultants - WinToolsSuite**
+![C++](https://img.shields.io/badge/C++-Latest-blue?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+![Maintenance](https://img.shields.io/badge/Maintenance-Actif-green?style=for-the-badge)
 
-## 📋 Description
+### **Ayi NEDJIMI Consultants - WinToolsSuite**
 
-Outil de vérification complète des états VBS (Virtualization-Based Security), Credential Guard, HVCI et attestation TPM pour la sécurité Windows.
+</div>
 
+---
+
+## 📋 À Propos
+
+**🚀 Credential Guard Checker** est un projet développé par **Ayi NEDJIMI Consultants**, expert en cybersécurité et intelligence artificielle.
+
+Ce projet combine expertise technique et bonnes pratiques de développement pour offrir une solution robuste et sécurisée.
+
+---
 
 ## ✨ Fonctionnalités
 
-- **Vérification VBS**: Query WMI Win32_DeviceGuard pour VirtualizationBasedSecurityStatus
-- **Credential Guard**: Détection via SecurityServicesRunning (bit 1)
-- **HVCI**: Vérification Hypervisor-protected Code Integrity (bit 2)
-- **TPM**: Détection présence via Tbsi_GetDeviceInfo
-- **Prérequis**: Test Secure Boot, DEP, Architecture, Virtualisation
-- **Configuration registre**: Lecture HKLM\SYSTEM\CurrentControlSet\Control\DeviceGuard
-- **Export CSV UTF-8 BOM**: Sauvegarde du rapport de vérification
+- ✅ Solution professionnelle et robuste
+- ✅ Code propre et maintenable
+- ✅ Documentation complète
+- ✅ Prêt pour la production
 
+---
 
-## 🔌 APIs Utilisées
+## 📌 Prérequis
 
-- `wbemuuid.lib`: WMI pour Win32_DeviceGuard (états VBS/CG/HVCI)
-- `tbs.lib`: TPM Base Services (Tbsi_Context_Create, Tbsi_GetDeviceInfo)
-- `advapi32.lib`: Accès registre et GetFirmwareEnvironmentVariable
-- `comctl32.lib`: ListView, StatusBar
+- C++ installé
+- Dépendances du projet (voir documentation)
 
+---
 
-## Compilation
+## ⚙️ Installation
 
-```batch
-go.bat
+### Cloner le repository
+
+```bash
+git clone https://github.com/VOTRE_USERNAME/CredentialGuardChecker.git
+cd CredentialGuardChecker
 ```
 
-Ou manuellement:
-```batch
-cl.exe /EHsc /std:c++17 CredentialGuardChecker.cpp wbemuuid.lib comctl32.lib tbs.lib advapi32.lib ole32.lib oleaut32.lib user32.lib gdi32.lib /link /SUBSYSTEM:WINDOWS
-```
 
+---
 
 ## 🚀 Utilisation
 
-1. **Vérifier VBS/CG**: Interroge WMI pour obtenir les états de sécurité
-2. **Tester prérequis**: Vérifie Secure Boot, TPM, DEP, configuration registre
-3. **Exporter rapport**: Sauvegarde en CSV UTF-8
+Consultez la documentation complète pour les détails d'utilisation.
 
 
-## Interprétation des États
+---
 
-- **0**: Désactivé
-- **1**: Activé mais pas en cours d'exécution
-- **2**: Activé et en cours d'exécution (optimal)
+## 🛠️ Stack Technique
 
-### SecurityServicesRunning Bitmask
+```text
+💻 Langage Principal → C++
+🔧 Développement     → Bonnes pratiques & code propre
+📊 Qualité           → Tests & documentation
+🔒 Sécurité          → Audit de code & best practices
+```
 
-- **Bit 1**: Credential Guard
-- **Bit 2**: HVCI (Hypervisor-protected Code Integrity)
+---
 
+## 🤝 Contribution
 
-## 📌 Prérequis Système
+Les contributions sont les bienvenues ! N'hésitez pas à :
 
-- Windows 10 Enterprise/Education ou Windows Server 2016+
-- UEFI avec Secure Boot
-- TPM 2.0
-- Virtualisation matérielle (VT-x/AMD-V)
-- DEP activé
-- IOMMU support
+1. Fork le projet
+2. Créer une branche pour votre fonctionnalité (`git checkout -b feature/AmazingFeature`)
+3. Commit vos changements (`git commit -m 'Add some AmazingFeature'`)
+4. Push vers la branche (`git push origin feature/AmazingFeature`)
+5. Ouvrir une Pull Request
 
+---
 
-## Logging
+## 📄 License
 
-Logs sauvegardés dans: `%TEMP%\CredentialGuardChecker.log`
+Ce projet est sous licence MIT. Voir le fichier `LICENSE` pour plus de détails.
 
+---
 
-## Structure
-
-- **WMI COM**: Interrogation Win32_DeviceGuard via IWbemServices
-- **TPM TBS**: Détection TPM via TPM Base Services
-- **UI Française**: Interface complète en français
-
-
-## 💬 Notes
-
-- Credential Guard protège les identifiants contre vol (Pass-the-Hash, etc.)
-- HVCI garantit l'intégrité du code en mode noyau via hyperviseur
-- VBS requiert support matériel et configuration appropriée
-
-- --
-
-**WinToolsSuite** - Sécurité et Administration Windows
-Ayi NEDJIMI Consultants © 2025
-
-
-- --
+## 📬 Contact
 
 <div align="center">
 
-**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+**Développé par Ayi NEDJIMI Consultants**
 
-</div>
+Expert en Cybersécurité & Intelligence Artificielle
 
-- --
-
-<div align="center">
-
-**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
-
-</div>
-
-- --
-
-<div align="center">
-
-**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
-
-</div>
-
-- --
-
-<div align="center">
-
-**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+| Contact | Lien |
+|---------|------|
+| 🌐 **Site Web** | [ayinedjimi-consultants.fr](https://www.ayinedjimi-consultants.fr) |
+| 💼 **LinkedIn** | [Ayi NEDJIMI](https://www.linkedin.com/in/ayi-nedjimi) |
+| 🐦 **Twitter** | [@AyiNEDJIMI](https://x.com/AyiNEDJIMI) |
 
 </div>
 
@@ -128,6 +104,12 @@ Ayi NEDJIMI Consultants © 2025
 
 <div align="center">
 
-**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+### ⭐ Si ce projet vous a été utile, n'hésitez pas à lui donner une étoile ! ⭐
+
+---
+
+**© 2025 Ayi NEDJIMI Consultants** | Cybersécurité & Intelligence Artificielle
+
+*Développé avec expertise et rigueur technique*
 
 </div>
